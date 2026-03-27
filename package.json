@@ -1,0 +1,47 @@
+{
+  "name": "seoguard",
+  "version": "1.0.0",
+  "description": "Open-source SEO migration guardian — scan, compare, and protect your SEO during website migrations. Beautiful web GUI, zero-config, no database.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [
+    "seo",
+    "seo-audit",
+    "seo-migration",
+    "seo-checker",
+    "seo-scanner",
+    "website-migration",
+    "site-migration",
+    "seo-tool",
+    "seo-validator",
+    "meta-tags",
+    "sitemap-generator",
+    "image-scanner",
+    "keyword-extraction",
+    "web-crawler",
+    "open-graph",
+    "canonical-url",
+    "headings-checker",
+    "alt-text-checker",
+    "seo-comparison",
+    "nodejs"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "dependencies": {
+    "archiver": "^7.0.1",
+    "cheerio": "^1.0.0",
+    "express": "^4.21.0",
+    "uuid": "^10.0.0"
+  }
+}
