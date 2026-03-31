@@ -20,6 +20,10 @@
 
 [**Quick Start**](#-quick-start) · [**Features**](#-features) · [**How It Works**](#-how-it-works) · [**API Reference**](#-api-reference) · [**Contributing**](#-contributing)
 
+<br/>
+
+![SEOGuard Dashboard](screenshot_1.png)
+
 </div>
 
 ---
@@ -37,6 +41,8 @@ Every migration risks:
 - 🔗 **Missing canonical URLs** that cause duplicate content issues
 
 **SEOGuard snapshots your entire site's SEO before migration, then validates every page on the new site — flagging exactly what changed, what's missing, and how to fix it.**
+
+![SEOGuard SEO Check Results](screenshot_2.png)
 
 ---
 
